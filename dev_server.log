@@ -1,0 +1,13 @@
+
+> app@1.0.0 dev
+> vite
+
+
+  VITE v8.1.4  ready in 283 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+9:10:58 AM [vite] (client) hmr update /src/components/MemoryGallery.jsx, /src/index.css
+9:11:03 AM [vite] (client) hmr update /src/components/RelationshipTimer.jsx, /src/index.css
+9:11:08 AM [vite] (client) hmr update /src/App.jsx, /src/index.css
+9:11:13 AM [vite] (client) page reload index.html
