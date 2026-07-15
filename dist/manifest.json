@@ -1,0 +1,17 @@
+{
+  "name": "Love Road Map",
+  "short_name": "LoveRoadMap",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffe4e6",
+  "theme_color": "#f43f5e",
+  "description": "An application to remember special days and events.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
